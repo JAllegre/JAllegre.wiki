@@ -1,3 +1,3 @@
 Welcome to the JAllegre wiki!
 
-[VScode tips](Wiki Page Name)
+[VScode tips](VScode-tips)
