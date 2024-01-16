@@ -1,7 +1,14 @@
+# Useful settings
+### Bracket colorisation
+Search for "bracket pairs" and set "bracket pairs" to active "bracket pairs horizontal" to active
+
+#Useful Extentions
+- Highlight Matching Tag: Highlights matching closing and opening tags
 
 
 # User Snippets
-```
+
+```json
 	"log": {
 		"scope": "javascript,typescript,typescriptreact,javascriptreact",
 		"prefix": "!log",
