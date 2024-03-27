@@ -1,8 +1,3 @@
-# Useful settings
-
-### Bracket colorisation
-Search for "bracket pairs" and set "bracket pairs" to active "bracket pairs horizontal" to active
-
 # Useful Extentions
 - **Highlight Matching Tag**: Highlights matching closing and opening tags
 - **Code Spell Checker** + **French - Code Spell Checker**: Spelling checker for source code
