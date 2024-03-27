@@ -1,6 +1,17 @@
 # Useful Extentions
-- **Highlight Matching Tag**: Highlights matching closing and opening tags
-- **Code Spell Checker** + **French - Code Spell Checker**: Spelling checker for source code
+- **Prettier*
+- **ESlint**
+- **Prettier*
+- **ESlint**
+- **Highlight Matching Tag**
+- **Auto Rename Tag**
+- **Code Spell Checker** 
+- **Highlight Matching Tag**
+- **Auto Rename Tag**
+- **Code Spell Checker** 
+- **French - Code Spell Checker**
+- **Git Graph**
+
 
 # User Snippets
 
