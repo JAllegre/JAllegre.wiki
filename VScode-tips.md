@@ -1,11 +1,6 @@
 # Useful Extentions
-- **Prettier*
+- **Prettier**
 - **ESlint**
-- **Prettier*
-- **ESlint**
-- **Highlight Matching Tag**
-- **Auto Rename Tag**
-- **Code Spell Checker** 
 - **Highlight Matching Tag**
 - **Auto Rename Tag**
 - **Code Spell Checker** 
