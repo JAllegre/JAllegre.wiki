@@ -35,6 +35,7 @@
   "workbench.editor.enablePreview": false,
 
   "terminal.integrated.enablePersistentSessions": false,
+   "terminal.integrated.cwd": "${fileDirname}",
 
   "git.autofetch": true,
   "git.inputValidationSubjectLength": 250,
@@ -50,7 +51,10 @@
   "gitlens.views.commits.showBranchComparison": false,
   "gitlens.views.commits.pullRequests.showForBranches": false,
   "gitlens.views.commits.pullRequests.enabled": false,
-  "gitlens.views.showRelativeDateMarkers": false
+  "gitlens.views.showRelativeDateMarkers": false,
+
+  "cSpell.language": "en,fr",
+  "cSpell.userWords": ["jallegre"],
 }
 
 ```
