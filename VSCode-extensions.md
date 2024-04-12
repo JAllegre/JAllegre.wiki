@@ -1,0 +1,7 @@
+- **Prettier**
+- **ESlint**
+- **Highlight Matching Tag**
+- **Auto Rename Tag**
+- **Code Spell Checker** 
+- **French - Code Spell Checker**
+- **Git Graph**
