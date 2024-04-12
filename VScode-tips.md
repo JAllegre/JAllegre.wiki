@@ -36,8 +36,8 @@
   "workbench.editor.enablePreview": false,
 
   "terminal.integrated.enablePersistentSessions": false,
-   "terminal.integrated.cwd": "${fileDirname}",
-
+  "terminal.integrated.cwd": "${workspaceFolder}",
+ 
   "git.autofetch": true,
   "git.inputValidationSubjectLength": 250,
   "git.inputValidationLength": 250,
