@@ -1,5 +1,3 @@
-# VSCode Settings
-
 ```json
 {
   "window.title": "${folderName}",
