@@ -1,4 +1,5 @@
 ```json
+{
   "Debug log": {
     "scope": "javascript,typescript,typescriptreact,javascriptreact",
     "prefix": "*debug",
