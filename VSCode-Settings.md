@@ -8,7 +8,16 @@
   "editor.stickyScroll.enabled": false,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
-
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
   "workbench.colorCustomizations": { "tab.activeBackground": "#3f0064" },
   "workbench.tree.indent": 16,
   "workbench.editor.enablePreview": false,
