@@ -44,6 +44,8 @@
 
   "cSpell.language": "en,fr",
   "cSpell.userWords": ["jallegre"],
+
+  "editor.snippetSuggestions": "top"
 }
 
 ```
