@@ -1,6 +1,7 @@
 ## Useful commands
 
 - Ensure git open the VSCode/GitLens editor for interactive rebaase
+
 ```git config --global sequence.editor "code --wait --reuse-window"```
 
 ## Useful Settings
