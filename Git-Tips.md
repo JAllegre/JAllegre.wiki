@@ -19,6 +19,10 @@
 git config --global --get credential.helper
 
 # Git commands
+## Ensure git open the VSCode/GitLens editor for interactive rebase
+
+> git config --global sequence.editor "code --wait --reuse-window"
+
 ## Fully clean local working directory of untracked/ignored/cached files: 
 ???
 
