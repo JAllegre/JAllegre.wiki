@@ -29,7 +29,11 @@ git config --global sequence.editor "code --wait --reuse-window"
     "typescript",
     "typescriptreact"
   ],
-  "workbench.colorCustomizations": { "tab.activeBackground": "#3f0064" },
+  "workbench.colorCustomizations": { 
+    "tab.activeBackground": "#3f0064",
+    "editorWarning.foreground": "#968500",
+    "list.warningForeground": "#ff9500", 
+  },
   "workbench.tree.indent": 16,
   "workbench.editor.enablePreview": false,
 
