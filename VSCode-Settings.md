@@ -2,7 +2,7 @@
 
 - Ensure git open the VSCode/GitLens editor for interactive rebaase
 
-```
+```bash
 git config --global sequence.editor "code --wait --reuse-window"
 ```
 
