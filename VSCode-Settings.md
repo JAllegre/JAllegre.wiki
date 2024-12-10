@@ -13,6 +13,7 @@ git config --global sequence.editor "code --wait --reuse-window"
   "window.title": "${folderName}",
   "files.eol": "\n",
 
+  "editor.snippetSuggestions": "top",
   "editor.bracketPairColorization.enabled": true,
   "editor.guides.bracketPairs": "active",
   "editor.stickyScroll.enabled": false,
@@ -55,11 +56,16 @@ git config --global sequence.editor "code --wait --reuse-window"
   "gitlens.views.commits.pullRequests.showForBranches": false,
   "gitlens.views.commits.pullRequests.enabled": false,
   "gitlens.views.showRelativeDateMarkers": false,
+  "gitlens.hovers.enabled": false,
+  "git.ignoreRebaseWarning": true,
 
+  "cSpell.textDecorationColor": "#44baff",
   "cSpell.language": "en,fr",
   "cSpell.userWords": ["jallegre"],
 
-  "editor.snippetSuggestions": "top"
+  "git-graph.repository.fetchAndPrune": true,
+  "git-graph.dialog.merge.noFastForward": false,
+  "git-graph.dialog.resetCurrentBranchToCommit.mode": "Hard",
 }
 
 ```
