@@ -33,7 +33,9 @@ git config --global sequence.editor "code --wait --reuse-window"
   "workbench.colorCustomizations": { 
     "tab.activeBackground": "#3f0064",
     "editorWarning.foreground": "#968500",
-    "list.warningForeground": "#ff9500", 
+    "list.warningForeground": "#ff9500",
+    "diffEditor.removedTextBackground": "#FF000077",
+    "diffEditor.insertedTextBackground": "#00FF0066",
   },
   "workbench.tree.indent": 16,
   "workbench.editor.enablePreview": false,
